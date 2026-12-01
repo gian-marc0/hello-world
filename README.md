@@ -1,9 +1,3 @@
-# Hola Mundo desde Git y Github
+# Mi empresa unicornio
 
-Bienvenido
-
-Algo más de texto
-
-
-Hola esto es otra línea
-
+Mi empresa unicornio me va a permitir ganar un millón de dólares al año. 🤑
